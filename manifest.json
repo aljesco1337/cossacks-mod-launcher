@@ -9,12 +9,12 @@
     "ren": {
       "workshopId": "3398700006",
       "name": "Renaissance",
-      "versionLabel": "0.42",
-      "versionNumber": 420,
-      "updatedAt": "2026-12-01T04:28:44+02:00",
-      "downloadUrl": "https://github.com/aljesco1337/cossacks-mod-launcher/releases/download/ren-v0.42/Renaissance_0.42.zip",
-      "sha256": "sha256:c54dd1888675785794982f11ae7fa3003c7d15a6947645c9b0dc9af5f4d97b9e",
-      "size": 27682834
+      "versionLabel": "0.43",
+      "versionNumber": 430,
+      "updatedAt": "2026-12-31T05:28:40+02:00",
+      "downloadUrl": "https://github.com/aljesco1337/cossacks-mod-launcher/releases/download/ren-v0.43/Renaissance_0.43.zip",
+      "sha256": "sha256:934836db20973f1130ac6f71e350b96a647373d8cb3d3f2d7338a54257dc7a5e",
+      "size": 27716578
     }
   }
 }
